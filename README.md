@@ -4,13 +4,17 @@
 
 When event details are spread across calls and messages, a date change can get missed. The goal is to help clients request an event booking and give the Sahu Event House team a way to review dates, coordinate site visits and track each request.
 
-[Propose an idea](https://github.com/hemsagar1/seh-sahu-event-house/issues) · [Contribution guide](CONTRIBUTING.md) · [Roadmap](#proposed-roadmap)
+[Live demo](https://sahu-event-house.web.app/) · [Download source ZIP](https://github.com/hemsagar1/seh-sahu-event-house/archive/refs/heads/main.zip) · [Propose an idea](https://github.com/hemsagar1/seh-sahu-event-house/issues) · [Contribution guide](CONTRIBUTING.md) · [Roadmap](#proposed-roadmap)
 
 ## Demo
 
 **[View Sahu Event House in your browser →](https://sahu-event-house.web.app/)**
 
 Explore the hosted site’s **Services** and **Process** sections or select **Explore Packages**. The site showcases event services including weddings, photography and decoration. This separate web experience goes beyond the starter code currently in this repository.
+
+### Use the web app on your phone
+
+Open the [hosted site](https://sahu-event-house.web.app/) in your mobile browser. If the menu offers **Install app** or **Add to Home Screen**, select it and follow the prompts. The web app may appear as **seh**. This opens the hosted experience. A matching Android APK is not available in GitHub Releases yet.
 
 ## How the proposed app would work
 
@@ -23,13 +27,30 @@ The local app launches the Flutter counter demo. Tap **+** to increase the count
 
 Booking and admin screens are still planned. Firebase Core, Authentication and Cloud Firestore are listed in [pubspec.yaml](pubspec.yaml), but the counter demo does not connect to a live backend. Use fictional data for development.
 
-## Run locally
+## Download or update the source
 
-Install [Flutter](https://docs.flutter.dev/get-started/install) with Dart `^3.10.8`, Git and a compatible emulator, device or browser.
+[Download the latest main branch as a ZIP](https://github.com/hemsagar1/seh-sahu-event-house/archive/refs/heads/main.zip) and extract it for a snapshot of the Flutter starter project. The archive excludes Git history and the separate hosted site's implementation. To receive updates with Git, use a clone instead.
+
+**First checkout**
 
 ```sh
 git clone https://github.com/hemsagar1/seh-sahu-event-house.git
 cd seh-sahu-event-house
+```
+
+**Update an existing clone** from its project folder. Save any local work first.
+
+```sh
+git switch main
+git pull --ff-only origin main
+flutter pub get
+```
+
+## Run locally
+
+From the extracted or cloned project folder, run the commands below after installing [Flutter](https://docs.flutter.dev/get-started/install) with Dart `^3.10.8`, Git and a compatible emulator, device or browser.
+
+```sh
 flutter doctor
 flutter pub get
 flutter devices
